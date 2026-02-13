@@ -1,0 +1,37 @@
+# goal integration of card.jsx into App.jsx
+
+Integrate the [CoachAnishaBirthdayExperience](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/card.jsx#4-768) component from [card.jsx](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/card.jsx) into the main [App.jsx](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/App.jsx), ensuring all dependencies (Tailwind CSS, Lucide React) are installed and configured correctly.
+
+## Proposed Changes
+
+### Dependencies
+- Install `lucide-react`
+- Install and configure `tailwindcss`, `postcss`, and `autoprefixer`
+
+### [Component Name]
+
+#### [MODIFY] [App.jsx](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/App.jsx)
+- Import [CoachAnishaBirthdayExperience](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/card.jsx#4-768) from `./card`.
+- Replace the boilerplate content with the [CoachAnishaBirthdayExperience](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/card.jsx#4-768) component.
+
+#### [MODIFY] [card.jsx](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/card.jsx)
+- Move completion of `<style jsx>` animations to [index.css](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/index.css) or a standard `<style>` block if possible, as standard React doesn't support [jsx](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/App.jsx) attribute on style tags without extra setup.
+
+#### [MODIFY] [index.css](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/index.css)
+- Add Tailwind directives (`@tailwind base;`, etc.).
+- Add the custom animations from [card.jsx](file:///c:/Users/SamuelDevanathan/Desktop/an/card/src/card.jsx).
+
+#### [MODIFY] [index.html](file:///c:/Users/SamuelDevanathan/Desktop/an/card/index.html)
+- Import "Pacifico" and "Playfair Display" fonts from Google Fonts.
+
+## Verification Plan
+
+### Automated Tests
+- Run `npm run dev` and check if the application loads without errors in the terminal.
+
+### Manual Verification
+- Open the application in the browser.
+- Verify that the "Dear Coach Anisha" page loads with the envelope.
+- Click the envelope and verify the transition to the heart collection page.
+- Check if icons (Heart, Sparkles, etc.) are rendering correctly.
+- Verify that Tailwind styles (colors, layout) are applied.
